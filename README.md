@@ -45,13 +45,13 @@ A equipe se uniu presencialmente para discussão e resolução das questões, ha
  **Maria Paula Mesquita Silva Saraiva**
   * **Foco principal:** Questão 1.
 
-* **Cecília Fernandes Kalume**
+ **Cecília Fernandes Kalume**
   * **Foco principal:** Questão 2.
 
-* **Francisco Davi Moreira**
+ **Francisco Davi Moreira**
   * **Foco principal:** Questão 3.
 
-* **João Pedro de Castro Alves**
+ **João Pedro de Castro Alves**
   * **Foco principal:** Questão 4.
 
 Vale ressaltar também que a equipe ainda se juntou durante a transcrição do relatório e também ao final do período para revisar o documento e fazer uma discussão final das resoluções.
