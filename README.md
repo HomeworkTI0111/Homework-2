@@ -40,7 +40,7 @@ regressão linear
 
 ---
 ## 🤝 Divisão de Tarefas
-A equipe se uniu presencialmente tanto na resolução do homework quanto na revisão do mesmo , porém no relátorio cada integrante ficou encarregado de passar uma questão do seguinte modo:
+A equipe se uniu presencialmente para discussão e resolução das questões, havendo divisão de tarefas apenas na passagem das anotações para o relatório, como segue:
 
  **Maria Paula Mesquita Silva Saraiva**
   * **Foco principal:** Questão 1.
@@ -73,4 +73,6 @@ A equipe se uniu presencialmente tanto na resolução do homework quanto na revi
     * Gráfico de dispersão e correlação de Pearson;
     * Regressão linear por mínimos quadrados;
     * Diagnóstico de resíduos e discussão das limitações do modelo.
+
+Vale ressaltar também que a equipe se juntou novamente para revisar o relatório e fazer uma discussão final das resoluções.
 
