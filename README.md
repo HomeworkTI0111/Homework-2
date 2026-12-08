@@ -42,10 +42,10 @@ regressão linear
 ## 🤝 Divisão de Tarefas
 A equipe se uniu presencialmente para discussão e resolução das questões, havendo divisão de tarefas apenas na passagem das anotações para o relatório, como segue:
 
- **Maria Paula Mesquita Silva Saraiva**
+  **Cecília Fernandes Kalume**
   * **Foco principal:** Questão 1.
 
- **Cecília Fernandes Kalume**
+ **Maria Paula Mesquita Silva Saraiva**
   * **Foco principal:** Questão 2.
 
  **Francisco Davi Moreira**
