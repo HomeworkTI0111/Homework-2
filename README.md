@@ -31,7 +31,7 @@ regressão linear
 ## 📂 Estrutura do Repositório
 
 * main.r                       # Script com todos os códigos em R desenvolvidos
-* TI0111_HW1_assignment.pdf    # Relatório final em PDF
+* HW2_estatística.pdf    # Relatório final em PDF
 * README.md                    # Documentação do repositório
 
 
