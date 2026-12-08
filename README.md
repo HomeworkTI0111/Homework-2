@@ -16,7 +16,7 @@ Repositório destinado à resolução, códigos em R e relatórios referentes ao
 ## 📌 Visão Geral do Projeto
 
 O objetivo do segundo homework é revisar e familiarizar-se com os conceitos de variáveis aleatórias discretas e contínuas, bem como com os métodos de estimação de parâmetros e
-regressão linear
+regressão linear  
 
 ---
 
@@ -31,7 +31,7 @@ regressão linear
 ## 📂 Estrutura do Repositório
 
 * main.r                       # Script com todos os códigos em R desenvolvidos
-* HW2_estatística.pdf    # Relatório final em PDF
+* HW2_estatística.pdf          # Relatório final em PDF
 * README.md                    # Documentação do repositório
 
 
