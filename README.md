@@ -33,7 +33,7 @@ regressão linear
 
 ## 📂 Estrutura do Repositório
 
-* main.r                       # Script com todos os códigos em R desenvolvidos
+* CodigoR_HW2                       # Arquivo com todos os códigos em R desenvolvidos
 * HW2_estatística.pdf          # Relatório final em PDF
 * README.md                    # Documentação do repositório
 
