@@ -40,7 +40,7 @@ regressão linear
 
 ---
 ## 🤝 Divisão de Tarefas
-A equipe se uniu presencialmente tanto na resolução do homework quanto na revisão do mesmo , porém no relátorio para agilizar o processo cada integrante ficou encarregado de passar uma questão do seguinte modo:
+A equipe se uniu presencialmente tanto na resolução do homework quanto na revisão do mesmo , porém no relátorio cada integrante ficou encarregado de passar uma questão do seguinte modo:
 
  **Maria Paula Mesquita Silva Saraiva**
   * **Foco principal:** Questão 1.
