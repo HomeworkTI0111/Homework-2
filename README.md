@@ -44,35 +44,14 @@ A equipe se uniu presencialmente para discussão e resolução das questões, ha
 
  **Maria Paula Mesquita Silva Saraiva**
   * **Foco principal:** Questão 1.
-  * **Contribuições:**
-    * Definição de M, p e dos parâmetros da distribuição binomial;
-    * Construção dos gráficos de PMF e CDF;
-    * Cálculo de esperança, variância, desvio padrão e probabilidades;
-    * Dedução da verossimilhança e do MLE e simulação da amostra de Bernoulli.
 
 * **Cecília Fernandes Kalume**
   * **Foco principal:** Questão 2.
-  * **Contribuições:**
-    * Cálculo de N e p_alerta;
-    * Aproximação de Poisson e discussão de sua adequação;
-    * Comparação de esperança e variância entre as distribuições exata e aproximada;
-    * Simulação de 10.000 dias e sobreposição da PMF de Poisson.
 
 * **Francisco Davi Moreira**
   * **Foco principal:** Questão 3.
-  * **Contribuições:**
-    * Implementação da transformação de Box-Muller;
-    * Comparação com `rnorm()` e cálculo de T_crit;
-    * Comparação de métricas empíricas e teóricas;
-    * Construção dos histogramas e análise visual.
 
 * **João Pedro de Castro Alves**
   * **Foco principal:** Questão 4.
-  * **Contribuições:**
-    * Geração das 100 observações emparelhadas de X e T;
-    * Gráfico de dispersão e correlação de Pearson;
-    * Regressão linear por mínimos quadrados;
-    * Diagnóstico de resíduos e discussão das limitações do modelo.
 
-Vale ressaltar também que a equipe se juntou novamente para revisar o relatório e fazer uma discussão final das resoluções.
-
+Vale ressaltar também que a equipe ainda se juntou durante a transcrição do relatório e também ao final do período para revisar o documento e fazer uma discussão final das resoluções.
