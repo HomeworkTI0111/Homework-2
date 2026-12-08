@@ -23,8 +23,11 @@ regressão linear
 ## 🛠️️ Tecnologias e Ferramentas Utilizadas
 
 * **Linguagem:** R
-* **Bibliotecas R:** 
-  * Funções nativas do R (rbinom, dpois, plot, cor, etc.)
+* **Funções nativas do R utilizadas:**
+  * Distribuições: `dbinom`, `pbinom`, `rbinom`, `dpois`, `pnorm`, `qnorm`, `rnorm`, `runif`
+  * Estatística descritiva e visualização: `mean`, `sd`, `plot`, `hist`, `stepfun`, `qqnorm`
+  * Correlação e regressão: `cor`, `lm`, `summary`, `residuals`
+* **Relatório:** LaTeX (PDF final)
 
 ---
 
@@ -37,5 +40,37 @@ regressão linear
 
 ---
 ## 🤝 Divisão de Tarefas
-A equipe se uniu presencialmente tanto na resolução do homework quanto na revisão do mesmo.
+A equipe se uniu presencialmente tanto na resolução do homework quanto na revisão do mesmo , porém no relátorio para agilizar o processo cada integrante ficou encarregado de passar uma questão do seguinte modo:
+
+ **Maria Paula Mesquita Silva Saraiva**
+  * **Foco principal:** Questão 1.
+  * **Contribuições:**
+    * Definição de M, p e dos parâmetros da distribuição binomial;
+    * Construção dos gráficos de PMF e CDF;
+    * Cálculo de esperança, variância, desvio padrão e probabilidades;
+    * Dedução da verossimilhança e do MLE e simulação da amostra de Bernoulli.
+
+* **Cecília Fernandes Kalume**
+  * **Foco principal:** Questão 2.
+  * **Contribuições:**
+    * Cálculo de N e p_alerta;
+    * Aproximação de Poisson e discussão de sua adequação;
+    * Comparação de esperança e variância entre as distribuições exata e aproximada;
+    * Simulação de 10.000 dias e sobreposição da PMF de Poisson.
+
+* **Francisco Davi Moreira**
+  * **Foco principal:** Questão 3.
+  * **Contribuições:**
+    * Implementação da transformação de Box-Muller;
+    * Comparação com `rnorm()` e cálculo de T_crit;
+    * Comparação de métricas empíricas e teóricas;
+    * Construção dos histogramas e análise visual.
+
+* **João Pedro de Castro Alves**
+  * **Foco principal:** Questão 4.
+  * **Contribuições:**
+    * Geração das 100 observações emparelhadas de X e T;
+    * Gráfico de dispersão e correlação de Pearson;
+    * Regressão linear por mínimos quadrados;
+    * Diagnóstico de resíduos e discussão das limitações do modelo.
 
