@@ -184,9 +184,11 @@ print(resultados, digits = 4)
 #4.1
 n_amostra <- 100
 
-X_q4 <- rbinom(n_amostra, size = 50, prob = 0.325)# X ~ Binomial(50, 0.325) da Questao 1
+# X ~ Binomial(50, 0.325) da Questao 1
+X_q4 <- rbinom(n_amostra, size = 50, prob = 0.325)
 
-T_q4 <- 62 + 3.5 * boxmuller(n_amostra) # T ~ N(62, 3.5^2) usando a funcao Box-Muller da Questao 3
+# T ~ N(62, 3.5^2) usando a funcao Box-Muller da Questao 3
+T_q4 <- 62 + 3.5 * boxmuller(n_amostra) 
 
 #4.2
 par(mar = c(5, 4, 4, 2))
