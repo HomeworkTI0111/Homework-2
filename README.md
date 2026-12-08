@@ -1,4 +1,4 @@
-0# Homework-2
+ Homework-2
 Repositório destinado à resolução, códigos em R e relatórios referentes ao **Homework 2** da disciplina de **Estatística para Engenharia**, do curso de Engenharia de Computação da Universidade Federal do Ceará (UFC).
 
 ---
